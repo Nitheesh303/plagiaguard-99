@@ -1,0 +1,28 @@
+/* Glow effect on click or hover */
+.glow-card {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.glow-card::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 1rem;
+  border: 2px solid #6366F1; /* indigo glow */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.glow-card:hover::after {
+  opacity: 1;
+}
+
+.click-glow::after {
+  opacity: 1 !important;
+  transition: opacity 0.4s ease;
+}
