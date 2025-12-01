@@ -11,7 +11,7 @@ const SummaryCard = ({ title, value, color }) => {
     blue: "from-blue-200 to-blue-50 border-blue-300",
     red: "from-red-200 to-red-50 border-red-300",
     green: "from-green-200 to-green-50 border-green-300",
-    purple: "from-purple-200 to-purple-50 border-purple-300",
+    red: "from-red-200 to-red-50 border-red-300",
   };
   const classes = colorMap[color] || "from-gray-200 to-gray-50 border-gray-300";
 
@@ -30,7 +30,7 @@ const getGreeting = (hour) => {
   if (hour >= 5 && hour < 12) return { greeting: "Good Morning", icon: "🌅" };
   if (hour >= 12 && hour < 17) return { greeting: "Good Afternoon", icon: "☀️" };
   if (hour >= 17 && hour < 20) return { greeting: "Good Evening", icon: "🌇" };
-  return { greeting: "Good Night", icon: "🌙" };
+  return { greeting: "Good Night", icon: "🥶" };
 };
 
 const StudentDashboard = () => {
@@ -118,7 +118,7 @@ const StudentDashboard = () => {
             pauseDuration={100}   // shorter pause between lines
             loop={false}            // keep looping the messages
             showCursor={true}
-            cursorCharacter="|"
+            cursorCharacter="🍾"
             className="text-2xl font-semibold text-indigo-600"
               textColors={["#6366F1", "#EC4899", "#10B981"]} 
           />
@@ -149,7 +149,7 @@ const StudentDashboard = () => {
             <SummaryCard title="Average Score" value={avgScore.toFixed(2)} color="blue" />
             <SummaryCard title="Average Plagiarism" value={avgPlagiarism.toFixed(2)} color="red" />
             <SummaryCard title="Total Submissions" value={studentSubs.length} color="green" />
-            <SummaryCard title="Class Rank" value={`${rank} / ${studentSubs.length}`} color="purple" />
+            <SummaryCard title="Class Rank" value={`${rank} / ${studentSubs.length}`} color="red" />
           </div>
 
           {/* Upload Section */}
@@ -192,7 +192,7 @@ const StudentDashboard = () => {
                       <div className="w-full h-3 bg-gray-200 rounded-full overflow-hidden">
                         <div
                           className={`h-3 rounded-full ${
-                            sub.score > 80 ? "bg-green-500" : sub.score > 60 ? "bg-yellow-400" : "bg-red-400"
+                            sub.score > 80 ? "bg-black-500" : sub.score > 60 ? "bg-yellow-400" : "bg-red-400"
                           } transition-all duration-700`}
                           style={{ width: `${sub.score}%` }}
                         ></div>

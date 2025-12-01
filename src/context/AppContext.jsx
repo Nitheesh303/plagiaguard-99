@@ -57,17 +57,8 @@ const sampleSubmissions = [
     feedback: "Needs improvement.",
     version: 1,
     uploadedAt: "2025-10-22 01:15 PM"
-  },
-  { 
-    id: 6,
-    student: "Sukanya",
-    assignment: "EOD",
-    score: 82,
-    plagiarism: 8,
-    feedback: "Good calculations.",
-    version: 1,
-    uploadedAt: "2025-10-20 03:30 PM"
   }
+  
 ];
 
 export default function AppProvider({ children }) {
